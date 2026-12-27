@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#54152d">
+  <meta name="description" content="A little universe of love, made for Jael.">
+  <title>For Jael ❤️ | A Little Universe of Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">J <span>♥</span> R</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="nav">
+      <a href="#story">Our story</a><a href="#letters">Letters</a><a href="#journey">Journey</a><a href="#surprise">Surprise</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">A little place on the internet, made with love</p>
+      <h1>For my Jael <span>♥</span></h1>
+      <p class="hero-copy">Even when miles are between us, you still have a home in my heart.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#surprise">Open your surprise <span>♡</span></a>
+        <a class="btn ghost" href="#story">Our little story</a>
+      </div>
+      <div class="hero-note">Made with all my love · Ricky</div>
+      <div class="scroll-cue">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="section intro" id="story">
+      <p class="eyebrow">A story that is still being written</p>
+      <h2>Distance is only a number.<br><em>Love is what stays.</em></h2>
+      <p class="section-copy">Some people make ordinary days feel special. You are one of those people, Jael. This little corner is a collection of reminders that you are thought of, missed, appreciated and loved.</p>
+      <div class="memory-grid">
+        <article class="memory-card photo-card">
+          <img src="assets/photo1.jpg" alt="A favourite memory together" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">Add your favourite photo<br><small>assets/photo1.jpg</small></div>
+          <div class="card-caption">A memory worth keeping</div>
+        </article>
+        <article class="memory-card quote-card">
+          <span class="quote-mark">“</span>
+          <p>Every love story is beautiful, but the one I keep hoping to write with you is my favourite.</p>
+          <small>— Ricky</small>
+        </article>
+        <article class="memory-card photo-card">
+          <img src="assets/photo2.jpg" alt="A special moment" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">Add another photo<br><small>assets/photo2.jpg</small></div>
+          <div class="card-caption">A smile I never forget</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section letters-section" id="letters">
+      <p class="eyebrow">For every kind of day</p>
+      <h2>Open when you need a little love</h2>
+      <p class="section-copy">Choose an envelope. There's a message waiting for you.</p>
+      <div class="letter-grid">
+        <button class="letter" data-letter="miss"><span>💌</span><b>Open when you miss me</b><small>A reminder that you are missed too</small></button>
+        <button class="letter" data-letter="sad"><span>🌷</span><b>Open when you're sad</b><small>A little warmth for a difficult day</small></button>
+        <button class="letter" data-letter="smile"><span>✨</span><b>Open when you need a smile</b><small>A reason to let that smile shine</small></button>
+        <button class="letter" data-letter="love"><span>❤️</span><b>Open when you need to feel loved</b><small>Because you deserve to hear it</small></button>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <p class="eyebrow">A little journey, just for us</p>
+      <h2>From my heart to yours</h2>
+      <p class="section-copy">Tap each star along the way.</p>
+      <div class="journey-track">
+        <button class="star-stop active" data-stop="0"><span>✦</span><small>The beginning</small></button>
+        <button class="star-stop" data-stop="1"><span>✦</span><small>My favourite thing</small></button>
+        <button class="star-stop" data-stop="2"><span>✦</span><small>Even from afar</small></button>
+        <button class="star-stop" data-stop="3"><span>✦</span><small>What I hope for</small></button>
+      </div>
+      <div class="journey-message" id="journeyMessage" aria-live="polite">Somewhere along the way, you became someone very special to me. And I am grateful for every beautiful part of our story.</div>
+    </section>
+
+    <section class="section surprise-section" id="surprise">
+      <div class="surprise-panel">
+        <p class="eyebrow">One last thing</p>
+        <h2>A letter for you, Jael</h2>
+        <p class="section-copy">Take a quiet moment and open it.</p>
+        <button class="btn primary" id="openLetter">Open my heart 💗</button>
+        <div class="love-letter hidden" id="loveLetter">
+          <div class="letter-top">To my Jael,</div>
+          <p>I may not always find the perfect words, but I hope you never doubt that you matter to me. I miss your presence, your smile and the little moments that make our connection special.</p>
+          <p>If I have hurt, annoyed or upset you in any way, I am truly sorry. I never want my actions to make you feel less valued. I hope that, when you're ready, we can find our way back to talking, understanding and sharing smiles again.</p>
+          <p>Until then, please remember that distance does not erase the care I have for you. I am wishing you peace, happiness and beautiful days. You deserve all the good things life can bring.</p>
+          <p class="signature">With love, always,<br><span>Ricky ❤️</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section music-section">
+      <p class="eyebrow">Set the mood</p>
+      <h2>A song for this moment</h2>
+      <p class="section-copy">Add an MP3 you have permission to use and name it <b>our-song.mp3</b> inside the assets folder.</p>
+   <audio id="music" controls preload="auto">
+  <source src="./assets/our-song.mp3" type="audio/mpeg">
+</audio>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-rose">✿</div>
+    <p>Somewhere under the same sky, you're being thought of.</p>
+    <div class="footer-sign">Jael <span>♥</span> Ricky</div>
+    <small>Made with love. Always.</small>
+  </footer>
+
+  <div class="modal hidden" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-flower">🌹</div>
+      <h3 id="modalTitle">A little note for you</h3>
+      <p id="modalText"></p>
+      <button class="btn primary" id="modalOkay">Keep this close ❤️</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
